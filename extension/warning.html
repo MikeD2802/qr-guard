@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="referrer" content="no-referrer">
+<title>QR Guard</title>
+<link rel="stylesheet" href="page.css">
+<script type="module" src="warning.js"></script>
+<header><img src="icons/48.png" alt="" width="24" height="24"><h1 id="title">QR Guard</h1></header>
+<main>
+  <div id="summary" role="status">
+    <p id="status"></p>
+    <p id="destination"></p>
+  </div>
+  <div id="busy" hidden></div>
+  <ul id="cautions" aria-label="Warnings"></ul>
+  <section id="trail" hidden>
+    <h2>What the code contains</h2>
+    <p class="address" id="content"></p>
+    <div id="redirects" hidden>
+      <h2 id="hops-title">Then it redirects to</h2>
+      <ol id="hops"></ol>
+    </div>
+  </section>
+  <p id="note" hidden></p>
+</main>
+<footer>
+  <button id="close" class="primary">Close</button>
+  <button id="go" hidden></button>
+  <button id="show" class="quiet" hidden>Show the code until I refresh</button>
+</footer>
+</html>

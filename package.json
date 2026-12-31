@@ -1,0 +1,8 @@
+{
+  "name": "qr-guard",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "devDependencies": { "playwright": "1.63.0", "qrcode": "^1.5.4" }
+}
